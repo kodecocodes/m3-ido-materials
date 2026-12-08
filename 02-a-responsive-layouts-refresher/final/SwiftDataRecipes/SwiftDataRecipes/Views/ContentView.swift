@@ -38,13 +38,40 @@ struct ContentView: View {
   @Environment(\.modelContext)
   private var modelContext
 
+  @Environment(\.horizontalSizeClass)
+  private var horizontalSizeClass
+
+  @Environment(\.verticalSizeClass)
+  private var verticalSizeClass
+
   var body: some View {
     NavigationSplitView(sidebar: { RecipeListView() }, detail: { RecipeDetailView(recipe: nil) })
+      .safeAreaInset(edge: .bottom) {
+        VStack(spacing: 4) {
+          Text("Width: \(sizeClassName(horizontalSizeClass))")
+          Text("Height: \(sizeClassName(verticalSizeClass))")
+        }
+        .font(.caption)
+        .padding(8)
+        .frame(maxWidth: .infinity)
+        .background(.bar)
+      }
       .task {
         for recipe in Recipe.sampleData {
           modelContext.insert(recipe)
         }
       }
+  }
+
+  private func sizeClassName(_ sizeClass: UserInterfaceSizeClass?) -> String {
+    switch sizeClass {
+    case .compact:
+      return "Compact"
+    case .regular:
+      return "Regular"
+    default:
+      return "Unspecified"
+    }
   }
 }
 
