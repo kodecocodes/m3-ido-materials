@@ -17,6 +17,10 @@
 		04AFB9D82E1DF28900CE06CD /* Ingredient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04AFB9D72E1DF28900CE06CD /* Ingredient.swift */; };
 		04AFB9DE2E22DCAD00CE06CD /* SampleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04AFB9DD2E22DCAD00CE06CD /* SampleData.swift */; };
 		04AFB9E02E22DFA600CE06CD /* RecipeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04AFB9DF2E22DFA600CE06CD /* RecipeDetailView.swift */; };
+		04E9D2E030CBA13600B07395 /* ShoppingListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04E9D2DF30CBA13600B07395 /* ShoppingListView.swift */; };
+		04E9D2E130CBA13600B07395 /* MapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04E9D2DC30CBA13600B07395 /* MapView.swift */; };
+		04E9D2E230CBA13600B07395 /* PhotosView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04E9D2DD30CBA13600B07395 /* PhotosView.swift */; };
+		04E9D2E330CBA13600B07395 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04E9D2DE30CBA13600B07395 /* SettingsView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -31,6 +35,10 @@
 		04AFB9D72E1DF28900CE06CD /* Ingredient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ingredient.swift; sourceTree = "<group>"; };
 		04AFB9DD2E22DCAD00CE06CD /* SampleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleData.swift; sourceTree = "<group>"; };
 		04AFB9DF2E22DFA600CE06CD /* RecipeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeDetailView.swift; sourceTree = "<group>"; };
+		04E9D2DC30CBA13600B07395 /* MapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapView.swift; sourceTree = "<group>"; };
+		04E9D2DD30CBA13600B07395 /* PhotosView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotosView.swift; sourceTree = "<group>"; };
+		04E9D2DE30CBA13600B07395 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		04E9D2DF30CBA13600B07395 /* ShoppingListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShoppingListView.swift; sourceTree = "<group>"; };
 		18D775BD22AD944300AE281E /* SwiftDataRecipes.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwiftDataRecipes.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -80,9 +88,13 @@
 			isa = PBXGroup;
 			children = (
 				04AFB9C02E1DEE6C00CE06CD /* AppMain.swift */,
-				04AFB9C22E1DEE6C00CE06CD /* ContentView.swift */,
-				04AFB9DF2E22DFA600CE06CD /* RecipeDetailView.swift */,
 				042C565F2F5E5CCD005AE0EA /* BeverageDetailView.swift */,
+				04AFB9C22E1DEE6C00CE06CD /* ContentView.swift */,
+				04E9D2DC30CBA13600B07395 /* MapView.swift */,
+				04E9D2DD30CBA13600B07395 /* PhotosView.swift */,
+				04AFB9DF2E22DFA600CE06CD /* RecipeDetailView.swift */,
+				04E9D2DE30CBA13600B07395 /* SettingsView.swift */,
+				04E9D2DF30CBA13600B07395 /* ShoppingListView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -205,6 +217,10 @@
 				04AFB9D82E1DF28900CE06CD /* Ingredient.swift in Sources */,
 				04AFB9E02E22DFA600CE06CD /* RecipeDetailView.swift in Sources */,
 				04AFB9C72E1DEE6C00CE06CD /* ContentView.swift in Sources */,
+				04E9D2E030CBA13600B07395 /* ShoppingListView.swift in Sources */,
+				04E9D2E130CBA13600B07395 /* MapView.swift in Sources */,
+				04E9D2E230CBA13600B07395 /* PhotosView.swift in Sources */,
+				04E9D2E330CBA13600B07395 /* SettingsView.swift in Sources */,
 				042C56602F5E5CCD005AE0EA /* BeverageDetailView.swift in Sources */,
 				04AFB9C82E1DEE6C00CE06CD /* AppMain.swift in Sources */,
 			);
