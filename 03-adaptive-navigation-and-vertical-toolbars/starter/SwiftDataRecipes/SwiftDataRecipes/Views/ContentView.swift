@@ -37,7 +37,7 @@ import SwiftUI
 struct ContentView: View {
   @Environment(\.modelContext)
   private var modelContext
-  
+
   @Environment(\.horizontalSizeClass)
   private var horizontalSizeClass
 
@@ -71,9 +71,14 @@ struct ContentView: View {
         .frame(maxWidth: .infinity)
         .background(.bar)
       }
+      .task {
+        for recipe in Recipe.sampleData {
+          modelContext.insert(recipe)
+        }
+      }
     }
   }
-  
+
   private func sizeClassName(_ sizeClass: UserInterfaceSizeClass?) -> String {
     switch sizeClass {
     case .compact:
@@ -84,7 +89,7 @@ struct ContentView: View {
       return "Unspecified"
     }
   }
-  
+
   /// Routes to the appropriate detail view based on recipe type.
   @ViewBuilder
   private func detailView(for recipe: Recipe) -> some View {
@@ -94,7 +99,7 @@ struct ContentView: View {
       RecipeDetailView(recipe: recipe)
     }
   }
-  
+
   /// Deletes recipes from the list and model context.
   private func deleteRecipes(offsets: IndexSet) {
     withAnimation {

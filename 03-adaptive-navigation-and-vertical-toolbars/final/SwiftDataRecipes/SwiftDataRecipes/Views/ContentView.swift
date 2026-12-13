@@ -121,7 +121,7 @@ struct RecipeListView: View {
       }
       .axisBehavior(.horizontalOnly)
       ToolbarItem {
-        Button(action: {}) {  //action here would put things in edit mode
+        Button(action: {}) {  // action here would put things in edit mode
           Label("Edit", systemImage: "pencil")
         }
       }

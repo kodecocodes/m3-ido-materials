@@ -68,6 +68,7 @@ class Recipe {
 
   /// Static fixtures used by `SampleData` for previews and testing.
   static let sampleData = [
+    // swiftlint:disable line_length
     Recipe(
       name: "Mom's Spaghetti",
       summary: "A great old fashioned spagehtti",
@@ -281,6 +282,7 @@ class Recipe {
       bakeTimeMinutes: 18,
       bakeTemperatureF: 400
     )
+    // swiftlint:enable line_length
   ]
 }
 

@@ -110,6 +110,7 @@ struct RecipeDetailView: View {
       Text(recipe?.name ?? "No recipe selected.")
         .font(.title.bold())
       HStack(spacing: 8) {
+        // swiftlint:disable:next force_unwrapping
         Text(LocalizedStringResource(stringLiteral: "\(type(of: recipe!))")) // force unwrapping for ease here
           .font(.caption.weight(.semibold))
           .padding(.horizontal, 10)
