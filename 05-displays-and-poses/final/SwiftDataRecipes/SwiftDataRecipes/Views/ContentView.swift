@@ -194,7 +194,7 @@ struct RecipeListView: View {
         RecipeDetailView(recipe: recipe)
       }
     }
-    .arrangementViewStyle(.split)
+    .arrangementViewStyle(.overlay)
   }
 }
 
