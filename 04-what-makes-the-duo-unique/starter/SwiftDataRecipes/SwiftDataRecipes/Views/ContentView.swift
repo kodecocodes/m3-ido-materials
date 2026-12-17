@@ -70,7 +70,7 @@ struct ContentView: View {
         ShoppingListView()
       }
       Tab("Map", systemImage: "map") {
-        ShoppingListView()
+        MapView()
       }
       Tab("Settings", systemImage: "gear") {
         SettingsView()
